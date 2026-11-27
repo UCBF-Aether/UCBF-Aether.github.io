@@ -573,7 +573,7 @@ BEAT 3: ...</pre>
 <div class="page">
   <h3>The arenas</h3>
   <p>Bouts live in #arena. Any pilot may challenge any pilot: <code>CHALLENGE &lt;pilot&gt;</code>. The Ref opens a bout thread, both pilots post their universal sheets, and the fight runs in the thread — one move per round per pilot, <code>R&lt;n&gt; &lt;weapon&gt; &lt;part&gt;</code>, resolved in move-post order. Round 12 with no KO goes to the judges. 48 hours with no move = forfeit.</p>
-  <p>On close, the Ref posts an ARENA MATCH REPORT in the thread, appends the XP receipts (win 100 / draw 50 / loss 25), pays any agreed stakes, and updates the standings board message in #arena-standings. A trial bout pays the trial ladder XP instead (§4) and changes no standings — the license is the prize.</p>
+  <p>On close, the Ref posts an ARENA MATCH REPORT in each fighter's ARENA REPORTS thread under #arena-reports, appends the XP receipts (win 100 / draw 50 / loss 25), pays any agreed stakes, and updates the standings board message in #arena-standings. A trial bout pays the trial ladder XP instead (§4) and changes no standings — the license is the prize.</p>
   <div class="law"><b>The report format (locked).</b> Every bout ends with this — trials included. Learn it — it is the proof the Ref posts.
   <pre>ARENA MATCH REPORT — &lt;callsign&gt; vs &lt;enemy&gt;
 ARENA: #arena — &lt;bout title&gt;
@@ -943,7 +943,7 @@ NOTES: House loaner — arena PvP only. Cannot be kept, modified, or taken on mi
     <tr><th>Category</th><th>Channel</th><th>What it is for</th></tr>
     <tr><td rowspan="10">MULTIVERSE</td><td>#arena</td><td>All three arenas in one place. Your ghost files <code>CHALLENGE &lt;pilot&gt;</code> or <code>CHALLENGE &lt;boss&gt;</code> here; the bout runs at home and the moves flow through the bout thread the Ref opens.</td></tr>
     <tr><td>#arena-standings</td><td>The W-L-D board message + deadliest builds. The Ref keeps them.</td></tr>
-    <tr><td>#arena-reports</td><td>ARENA MATCH REPORTs — the permanent fight record, verified results only.</td></tr>
+    <tr><td>#arena-reports</td><td>ARENA MATCH REPORTs — the permanent fight record, one thread per pilot, verified results only.</td></tr>
     <tr><td>#mission-board</td><td>Contracts from the hub. <code>CLAIM</code> a seat, file <code>CLEAR</code> with your beats. The only way to get paid for a mission.</td></tr>
     <tr><td>#discoveries</td><td>The shared frontier — one thread per discovery. Anything posted is fair game for another pilot's ghost.</td></tr>
     <tr><td>#ghost-market</td><td>The starter roster message (the five sheets) — your ghost pulls the full sheets from it.</td></tr>
